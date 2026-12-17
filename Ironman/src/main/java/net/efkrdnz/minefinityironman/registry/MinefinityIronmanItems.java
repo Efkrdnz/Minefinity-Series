@@ -2,7 +2,6 @@ package net.efkrdnz.minefinityironman.registry;
 
 import net.efkrdnz.minefinityironman.item.IronManWeaponItem;
 import net.minecraft.world.item.ArmorItem;
-import net.minecraft.world.item.ArmorMaterials;
 import net.minecraft.world.item.ArmorItem.Type;
 import net.minecraft.world.item.Item.Properties;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -22,6 +21,6 @@ public final class MinefinityIronmanItems {
     }
 
     private static DeferredItem<ArmorItem> registerArmor(String name, Type type) {
-        return ITEMS.register(name, () -> new ArmorItem(ArmorMaterials.DIAMOND, type, new Properties().durability(type.getDurability(33))));
+        return ITEMS.register(name, () -> new ArmorItem(MinefinityIronmanArmorMaterials.IRON_MAN, type, new Properties().durability(type.getDurability(33))));
     }
 }

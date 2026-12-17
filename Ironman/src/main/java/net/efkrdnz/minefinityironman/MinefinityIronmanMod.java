@@ -3,6 +3,7 @@ package net.efkrdnz.minefinityironman;
 import com.mojang.logging.LogUtils;
 import net.efkrdnz.minefinityironman.network.IronManNetwork;
 import net.efkrdnz.minefinityironman.network.JarvisNetwork;
+import net.efkrdnz.minefinityironman.registry.MinefinityIronmanArmorMaterials;
 import net.efkrdnz.minefinityironman.registry.MinefinityIronmanCreativeTabs;
 import net.efkrdnz.minefinityironman.registry.MinefinityIronmanEntities;
 import net.efkrdnz.minefinityironman.registry.MinefinityIronmanItems;
@@ -18,6 +19,7 @@ public final class MinefinityIronmanMod {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public MinefinityIronmanMod(IEventBus modEventBus) {
+        MinefinityIronmanArmorMaterials.ARMOR_MATERIALS.register(modEventBus);
         MinefinityIronmanItems.ITEMS.register(modEventBus);
         MinefinityIronmanEntities.register(modEventBus);
         MinefinityIronmanCreativeTabs.registerCreativeContent();
