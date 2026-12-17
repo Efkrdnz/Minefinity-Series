@@ -148,7 +148,7 @@ public final class SuitHudRenderer {
         int y = 9;
         graphics.hLine(x, x + 116, y, -1203052043);
         graphics.vLine(x, y, y + 23, -1203052043);
-        graphics.drawString(minecraft.font, state.selectedSystem().displayName().toUpperCase(), x + 6, y + 4, -10295553, false);
+        graphics.drawString(minecraft.font, state.selectedSystem().displayName().toUpperCase(Locale.ROOT), x + 6, y + 4, -10295553, false);
         graphics.drawString(minecraft.font, state.selectedFunction().displayName(), x + 6, y + 14, -2229249, false);
     }
 
@@ -163,7 +163,7 @@ public final class SuitHudRenderer {
         graphics.hLine(centerX - 28, centerX + 28, y + 24, -1975328779);
         String mode = state.autopilotActive()
             ? "JARVIS AUTOPILOT"
-            : (state.landingAssist() ? "LANDING ASSIST" : state.flightMode().displayName().toUpperCase() + " FLIGHT");
+            : (state.landingAssist() ? "LANDING ASSIST" : state.flightMode().displayName().toUpperCase(Locale.ROOT) + " FLIGHT");
         int actualSpeed = minecraft.player == null ? 0 : (int)Math.round(minecraft.player.getDeltaMovement().length() * 20.0);
         graphics.drawCenteredString(minecraft.font, mode + "  //  " + actualSpeed + " m/s", centerX, y + 4, -1508097);
         graphics.drawCenteredString(
@@ -171,7 +171,7 @@ public final class SuitHudRenderer {
             "LIMIT "
                 + FlightPhysics.speedPercent(state.speedStep())
                 + "%   •   "
-                + MinefinityKeyMappings.SUIT_ABILITY_3.getTranslatedKeyMessage().getString().toUpperCase()
+                + MinefinityKeyMappings.SUIT_ABILITY_3.getTranslatedKeyMessage().getString().toUpperCase(Locale.ROOT)
                 + ": TOGGLE",
             centerX,
             y + 14,
