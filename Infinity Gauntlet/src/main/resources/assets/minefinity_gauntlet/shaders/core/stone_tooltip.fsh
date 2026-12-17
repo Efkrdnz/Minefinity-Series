@@ -156,9 +156,9 @@ void main() {
             float angle = fi * PI / 3.0 + t * 0.18;
             vec2 gem = vec2(cos(angle) * min(0.52, aspect * 0.34), sin(angle) * 0.30);
             float glow = exp(-620.0 * dot(orbitP - gem, orbitP - gem));
-            float active = installed(fi);
-            orbitColor += stoneColor(fi) * glow * mix(0.10, 1.25, active);
-            orbitGlow += glow * mix(0.08, 0.82, active);
+            float isInstalled = installed(fi);
+            orbitColor += stoneColor(fi) * glow * mix(0.10, 1.25, isInstalled);
+            orbitGlow += glow * mix(0.08, 0.82, isInstalled);
         }
         float sweepIndex = mod((atan(p.y, p.x) / (2.0 * PI) + 0.5) * 6.0 - t * 0.22, 6.0);
         float colorIndex = floor(sweepIndex);
