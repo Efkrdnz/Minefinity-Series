@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.efkrdnz.minefinity.api.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientGlowMixin",
+    "ClientGlowColorMixin",
+    "CreativeModeInventoryScreenMixin",
+    "PlayerAnimationRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

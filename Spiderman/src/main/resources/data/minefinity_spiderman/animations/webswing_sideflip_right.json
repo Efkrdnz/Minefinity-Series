@@ -1,0 +1,293 @@
+{
+  "format_version": 1,
+  "id": "minefinity_spiderman:webswing_sideflip_right",
+  "rig": "minefinity_core:player_biped",
+  "display_name": "webswing sideflip right",
+  "duration": 1.1,
+  "fps": 20,
+  "loop_mode": "minefinity_core:once",
+  "tracks": [
+    {
+      "bone": "minefinity_core:root",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0.050543528,
+            0
+          ],
+          "rotation": [
+            27.1298,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 0.5,
+          "translation": [
+            0,
+            0.050543528,
+            0
+          ],
+          "rotation": [
+            13.5649,
+            0,
+            180
+          ],
+          "easing": "minefinity_core:linear"
+        },
+        {
+          "time": 0.9,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            360
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            360
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:body",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:left_arm",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            18.59728,
+            0,
+            -24.51476
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 0.9,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            20.0,
+            0,
+            -26.0
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:right_arm",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -240.554,
+            0,
+            -27.69257
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 0.9,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            24.84279,
+            0,
+            28.026
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:left_leg",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            39.54414,
+            0,
+            -33.17423
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 0.9,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            30.88297,
+            0,
+            -5.77719
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:right_leg",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            37.37466,
+            0,
+            28.85458
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 0.9,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            28.36978,
+            0,
+            8.05221
+          ],
+          "easing": "minefinity_core:smooth"
+        },
+        {
+          "time": 1.1,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    }
+  ]
+}

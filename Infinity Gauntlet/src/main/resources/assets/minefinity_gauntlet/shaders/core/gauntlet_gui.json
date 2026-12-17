@@ -1,0 +1,17 @@
+{
+  "vertex": "minefinity_gauntlet:gauntlet_gui",
+  "fragment": "minefinity_gauntlet:gauntlet_gui",
+  "attributes": ["Position", "Color"],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ScreenSize", "type": "float", "count": 2, "values": [1.0, 1.0] },
+    { "name": "Mouse", "type": "float", "count": 2, "values": [0.0, 0.0] },
+    { "name": "Time", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "PrimaryColor", "type": "float", "count": 3, "values": [0.3, 0.8, 1.0] },
+    { "name": "SecondaryColor", "type": "float", "count": 3, "values": [0.1, 0.2, 0.6] },
+    { "name": "Mode", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "Alpha", "type": "float", "count": 1, "values": [1.0] }
+  ]
+}

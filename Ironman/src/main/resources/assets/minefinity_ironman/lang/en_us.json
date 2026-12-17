@@ -1,0 +1,20 @@
+{
+  "item_group.minefinity_ironman.collection.iron_man": "Iron Man",
+  "item.minefinity_ironman.iron_man_helmet": "Iron Man Helmet",
+  "item.minefinity_ironman.iron_man_chestplate": "Iron Man Chestplate",
+  "item.minefinity_ironman.iron_man_leggings": "Iron Man Leggings",
+  "item.minefinity_ironman.iron_man_boots": "Iron Man Boots",
+  "item.minefinity_ironman.iron_man_weapon": "Iron Man Weapon Interface",
+  "entity.minefinity_ironman.homing_missile": "Suit Projectile",
+  "entity.minefinity_ironman.arc_projectile": "Arc Hand Cannon Round",
+  "key.categories.minefinity_ironman": "Minefinity Ironman",
+  "key.minefinity_ironman.jarvis_modifier": "JARVIS Voice Modifier",
+  "message.minefinity_ironman.jarvis.armed": "JARVIS ARMED - Hold your Voice Chat push-to-talk key",
+  "message.minefinity_ironman.jarvis.chestplate_required": "JARVIS OFFLINE - Equip the Iron Man Chestplate",
+  "message.minefinity_ironman.jarvis.listening": "JARVIS LISTENING - Voice is private",
+  "message.minefinity_ironman.jarvis.empty": "JARVIS: No microphone audio captured",
+  "message.minefinity_ironman.jarvis.captured": "JARVIS: Captured %.1f seconds of private audio",
+  "message.minefinity_ironman.jarvis.saved": "JARVIS test recording saved: %s",
+  "message.minefinity_ironman.jarvis.save_failed": "JARVIS could not save the test recording; check latest.log",
+  "message.minefinity_ironman.jarvis.processing": "JARVIS PROCESSING"
+}

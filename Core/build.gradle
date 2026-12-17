@@ -1,0 +1,72 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'minefinity-core'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = neo_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar') {
+    manifest {
+        attributes('Automatic-Module-Name': 'net.efkrdnz.minefinity.api')
+    }
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
+
+// OneDrive marks synced folders read-only, and Java cannot delete read-only folders on Windows,
+// so every build after the first would fail. Clear that flag inside build/ before any task runs.
+gradle.taskGraph.whenReady {
+    def buildDir = layout.buildDirectory.get().asFile
+    if (File.separatorChar == '\\' as char && buildDir.directory) {
+        def clearReadOnly = { File dir -> java.nio.file.Files.setAttribute(dir.toPath(), 'dos:readonly', false) }
+        clearReadOnly(buildDir)
+        buildDir.eachDirRecurse(clearReadOnly)
+    }
+}

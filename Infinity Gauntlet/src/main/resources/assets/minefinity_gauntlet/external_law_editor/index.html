@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Minefinity Universal Law Studio</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app" class="app loading">
+    <header class="topbar">
+      <div class="brand">
+        <div class="gauntlet-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div><strong>Universal Law Studio</strong><span id="connectionLabel">Connecting to Minecraft…</span></div>
+      </div>
+      <div class="law-fields">
+        <label>Name<input id="lawName" maxlength="48" placeholder="Universal law name"></label>
+        <label>Scope<select id="lawScope"><option value="personal">Personal</option><option value="dimension">Dimension</option><option value="world">World</option></select></label>
+        <label>Trigger<select id="lawTrigger"></select></label>
+      </div>
+      <div class="actions">
+        <button id="validateButton" class="secondary">Validate</button>
+        <button id="dryRunButton" class="secondary">Dry run</button>
+        <button id="saveButton" class="primary">Save law</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <aside class="palette-pane pane">
+        <div class="pane-title"><div><small>BUILDING BLOCKS</small><strong>Palette</strong></div><span id="paletteCount"></span></div>
+        <input id="paletteSearch" class="search" type="search" placeholder="Search name, description, ID…" autocomplete="off">
+        <div id="roleFilters" class="role-filters"></div>
+        <div id="palette" class="palette" aria-label="Law node palette"></div>
+      </aside>
+
+      <section class="canvas-pane pane">
+        <div class="pane-title canvas-toolbar">
+          <div><small>STRUCTURED CONTROL FLOW</small><strong>Law canvas</strong></div>
+          <div class="canvas-actions">
+            <button id="zoomOut" title="Zoom out">−</button>
+            <button id="zoomReset" title="Reset zoom"><span id="zoomLabel">100%</span></button>
+            <button id="zoomIn" title="Zoom in">+</button>
+            <button id="fitCanvas" title="Return to the top-left of the law">Fit</button>
+          </div>
+        </div>
+        <div id="canvasViewport" class="canvas-viewport">
+          <div id="canvas" class="canvas"></div>
+        </div>
+      </section>
+
+      <aside class="inspector-pane pane">
+        <div class="pane-title"><div><small>SELECTED OBJECT</small><strong>Inspector</strong></div></div>
+        <div id="inspector" class="inspector"></div>
+      </aside>
+    </main>
+
+    <footer class="statusbar">
+      <div id="status" class="status ready"><span class="status-dot"></span><span id="statusText">Connecting…</span></div>
+      <div id="metrics" class="metrics"></div>
+      <button id="advancedButton" class="text-button">Advanced JSON</button>
+    </footer>
+  </div>
+
+  <dialog id="jsonDialog" class="json-dialog">
+    <form method="dialog">
+      <header><div><small>ADVANCED</small><strong>Complete law JSON</strong></div><button value="cancel" aria-label="Close">×</button></header>
+      <p>UUID and long values use typed wrappers. Invalid structure is still rejected by Minecraft's server validator.</p>
+      <textarea id="lawJson" spellcheck="false"></textarea>
+      <footer><button value="cancel" class="secondary">Cancel</button><button id="applyJson" value="default" class="primary">Apply JSON</button></footer>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

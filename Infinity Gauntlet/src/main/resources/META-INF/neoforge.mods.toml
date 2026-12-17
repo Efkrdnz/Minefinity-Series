@@ -1,0 +1,48 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache License version 2.0"
+
+[[mods]]
+modId="minefinity_gauntlet"
+version="2"
+displayName="Minefinity Gauntlet"
+credits="efkrdnz"
+authors="Efkrdnz"
+description="infinity gauntlet hell yeah"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.minefinity_gauntlet]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.65,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_gauntlet]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_gauntlet]]
+modId="geckolib"
+type="required"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.minefinity_gauntlet]]
+modId="minefinity_core"
+type="required"
+versionRange="[1.2.0,2.0.0)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+    config="mixins.minefinity_gauntlet.json"
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

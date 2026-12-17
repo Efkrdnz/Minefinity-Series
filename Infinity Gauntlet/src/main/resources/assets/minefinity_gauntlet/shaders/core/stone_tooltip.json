@@ -1,0 +1,17 @@
+{
+  "vertex": "minefinity_gauntlet:stone_tooltip",
+  "fragment": "minefinity_gauntlet:stone_tooltip",
+  "attributes": ["Position", "Color"],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+    { "name": "RectOrigin", "type": "float", "count": 2, "values": [0.0, 0.0] },
+    { "name": "RectSize", "type": "float", "count": 2, "values": [1.0, 1.0] },
+    { "name": "Time", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "PrimaryColor", "type": "float", "count": 3, "values": [0.3, 0.8, 1.0] },
+    { "name": "SecondaryColor", "type": "float", "count": 3, "values": [0.1, 0.2, 0.6] },
+    { "name": "Mode", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "InstalledMask", "type": "float", "count": 1, "values": [0.0] }
+  ]
+}

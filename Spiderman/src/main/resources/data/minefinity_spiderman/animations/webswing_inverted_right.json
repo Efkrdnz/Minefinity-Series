@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "id": "minefinity_spiderman:webswing_inverted_right",
+  "rig": "minefinity_core:player_biped",
+  "display_name": "webswing inverted right",
+  "duration": 1,
+  "fps": 20,
+  "loop_mode": "minefinity_core:loop",
+  "tracks": [
+    {
+      "bone": "minefinity_core:root",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0.050543528,
+            0
+          ],
+          "rotation": [
+            180.0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:body",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:left_arm",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -10.0,
+            0,
+            8.0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:right_arm",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -10.0,
+            0,
+            -8.0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:left_leg",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -30.0,
+            0,
+            -36.0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    },
+    {
+      "bone": "minefinity_core:right_leg",
+      "keys": [
+        {
+          "time": 0,
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            -30.0,
+            0,
+            36.0
+          ],
+          "easing": "minefinity_core:smooth"
+        }
+      ]
+    }
+  ]
+}

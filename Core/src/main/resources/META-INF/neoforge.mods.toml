@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache License version 2.0"
+
+[[mods]]
+modId="minefinity_core"
+version="1.11.0"
+displayName="Minefinity Core"
+authors="Efkrdnz"
+description="Shared suit input, animation, client rendering, and integration contracts for Minefinity superhero mods."
+
+[[mixins]]
+config="mixins.minefinity_core.json"
+
+[[dependencies.minefinity_core]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.65,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_core]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="minefinity_spiderman"
+version="1.2.0"
+displayName="Minefinity Spiderman"
+authors="Efkrdnz"
+description='''
+A placeholder gold-equivalent Spider-Man suit with server-authoritative web swinging for the Minefinity series.
+'''
+
+[[mixins]]
+config="mixins.minefinity_spiderman.json"
+
+[[dependencies.minefinity_spiderman]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.244,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_spiderman]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_spiderman]]
+modId="minefinity_core"
+type="required"
+versionRange="[1.6.0,2.0.0)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="minefinity_ironman"
+version="0.7.0"
+displayName="Minefinity Ironman"
+authors="Efkrdnz"
+description='''
+Iron Man suits and a private, voice-enabled JARVIS assistant for the Minefinity series.
+'''
+
+[[mixins]]
+config="mixins.minefinity_ironman.json"
+
+[[dependencies.minefinity_ironman]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.244,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_ironman]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_ironman]]
+modId="minefinity_core"
+type="required"
+versionRange="[1.4.0,2.0.0)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.minefinity_ironman]]
+modId="voicechat_api"
+type="optional"
+versionRange="[2.6.20,)"
+ordering="AFTER"
+side="BOTH"

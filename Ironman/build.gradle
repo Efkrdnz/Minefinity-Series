@@ -1,0 +1,82 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'minefinity_ironman'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = neo_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'Simple Voice Chat'
+        url = 'https://maven.maxhenkel.de/repository/public'
+        content {
+            includeGroup 'de.maxhenkel.voicechat'
+        }
+    }
+}
+
+dependencies {
+    implementation files('libs/minefinity-core-1.11.0.jar')
+    // Optional at runtime (see neoforge.mods.toml), so compile only.
+    compileOnly 'de.maxhenkel.voicechat:voicechat-api:2.6.20'
+}
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes 'Automatic-Module-Name': 'net.efkrdnz.minefinityironman'
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// OneDrive marks synced folders read-only, and Java cannot delete read-only folders on Windows,
+// so every build after the first would fail. Clear that flag inside build/ before any task runs.
+gradle.taskGraph.whenReady {
+    def buildDir = layout.buildDirectory.get().asFile
+    if (File.separatorChar == '\\' as char && buildDir.directory) {
+        def clearReadOnly = { File dir -> java.nio.file.Files.setAttribute(dir.toPath(), 'dos:readonly', false) }
+        clearReadOnly(buildDir)
+        buildDir.eachDirRecurse(clearReadOnly)
+    }
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
